@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fotogram | Istanbul Edition</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,
+  %3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E
+  %3Crect width='64' height='64' rx='14' fill='%23022b33'/%3E
+  %3Ccircle cx='22' cy='22' r='8' fill='%23ff5c7c'/%3E
+  %3Ccircle cx='42' cy='22' r='8' fill='%23ffd166'/%3E
+  %3Ccircle cx='22' cy='42' r='8' fill='%2306d6a0'/%3E
+  %3Ccircle cx='42' cy='42' r='8' fill='%234ea8de'/%3E
+  %3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body onload="init()">
+
+  <header class="topbar">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-dots">
+          <span class="dot dot1"></span>
+          <span class="dot dot2"></span>
+          <span class="dot dot3"></span>
+          <span class="dot dot4"></span>
+          <span class="dot dot5"></span>
+        </div>
+        <span class="logo-text">Fotogram</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>My personal photo album</h1>
+    </div>
+  </section>
+
+  <main class="wrap container">
+    <section class="gallery" id="gallery"></section>
+  </main>
+
+  
+  <div class="modal" id="modal" onclick="closeModal()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-topbar">
+        <div class="modal-title" id="modalTitle"></div>
+        <button class="close-btn" onclick="closeModal()" aria-label="Close">×</button>
+      </div>
+
+      <div class="modal-stage">
+        <img class="modal-img" id="modalImg" alt="" tabindex="0">
+      </div>
+
+      <div class="modal-controls">
+        <button class="nav-btn" onclick="prevImage()" aria-label="Previous">&#10094;</button>
+        <button class="nav-btn" onclick="nextImage()" aria-label="Next">&#10095;</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Created by Akan Demirov</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
